@@ -1,0 +1,66 @@
+# QCRadar MCP Server
+
+Read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server providing AI assistants with live cross-border shopping-agent benchmarks, 11-country international parcel freight quotes, 20-day warehouse QC turnaround metrics, active shipping voucher summaries, and 100% local marketplace link normalization.
+
+> **Read-only & Privacy-safe**: Exposes only public cached aggregate endpoints on `api.qcradar.com` and zero-network URL parsing. Referral codes and tracking parameters are stripped; no user credentials, private accounts, or bulk QC media endpoints are accessed.
+
+## Tools Provided
+
+| Tool | Description | Network |
+|---|---|---|
+| `parse_china_shopping_link` | Normalize Taobao, Tmall, Weidian, 1688, or 40+ wrapped shopping-agent URLs into canonical item IDs | None (100% local) |
+| `compare_shopping_agents` | Compare 30+ shopping agents by live FX recharge markup %, active/paused status, and buyer caution flags | Read-only (`GET /api/platforms`) |
+| `estimate_international_shipping` | Live freight quotes across 11 destination countries (`US`, `GB`, `DE`, `FR`, `IT`, `ES`, `NL`, `BE`, `PL`, `CA`, `SA`) and weight buckets (`250g`–`5000g`) | Read-only (`GET /api/shipping/snapshot`) |
+| `get_agent_fulfillment_index` | Rolling 20-day post-purchase QC turnaround rate and P50/P80 lead-time benchmarks with methodology caveats | Read-only (`GET /api/fulfillment`) |
+| `get_agent_coupons` | Verified new-user shipping voucher packs for currently active, purchasable shopping agents | Read-only (`GET /api/spreadsheet/coupons`) |
+
+## Quick Start
+
+### Run from Source (Node.js >= 20)
+
+```sh
+git clone https://github.com/qcradar/qcradar-mcp-server.git
+cd qcradar-mcp-server
+npm install
+npm start
+```
+
+### Claude Desktop / Cursor / Windsurf Configuration
+
+Add to your MCP client configuration (`claude_desktop_config.json`, `.cursor/mcp.json`, or `mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "qcradar": {
+      "command": "node",
+      "args": ["/path/to/qcradar-mcp-server/src/cli.mjs"]
+    }
+  }
+}
+```
+
+### Run via Docker
+
+```sh
+docker build -t qcradar-mcp-server .
+docker run --rm -i qcradar-mcp-server
+```
+
+## Live Tools & Open Data
+
+- **QC Photo Finder**: [https://qcradar.com/qc](https://qcradar.com/qc)
+- **Agent Fulfillment Index**: [https://qcradar.com/agent-fulfillment](https://qcradar.com/agent-fulfillment)
+- **International Shipping Cost Estimator**: [https://qcradar.com/shipping-cost](https://qcradar.com/shipping-cost)
+- **Total Landed Cost Comparison**: [https://qcradar.com/cheapest-shopping-agent](https://qcradar.com/cheapest-shopping-agent)
+- **Shopping Agent Coupons**: [https://qcradar.com/coupons](https://qcradar.com/coupons)
+- **Open Methodology & Benchmarks**: [https://qcradar.github.io/](https://qcradar.github.io/) · [Zenodo Dataset (DOI: 10.5281/zenodo.24944148)](https://zenodo.org/records/24944148)
+
+## Data Caveats
+
+- **Fulfillment turnaround**: Reflects observed eligible outbound product referrals that yielded a new warehouse QC inspection batch within 20 days, not every private order placed on an agent platform.
+- **Shipping quotes**: Standard weight-tier carrier quotes prior to recharge FX markups, coupons, or volumetric surcharges.
+
+## License
+
+MIT ([`LICENSE`](LICENSE))

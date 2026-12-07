@@ -1,0 +1,53 @@
+{
+  "name": "@qcradar/mcp-server",
+  "version": "1.0.0",
+  "description": "Read-only Model Context Protocol (MCP) server for cross-border shopping agent comparisons, 11-country international shipping quotes, 20-day fulfillment turnaround benchmarks, and local marketplace link parsing.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "qcradar-mcp-server": "./src/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node ./src/cli.mjs",
+    "test": "node --test test/server.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "shopping-agent",
+    "cross-border",
+    "ecommerce",
+    "shipping",
+    "taobao",
+    "weidian",
+    "1688",
+    "qcradar"
+  ],
+  "homepage": "https://qcradar.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qcradar/qcradar-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qcradar/qcradar-mcp-server/issues"
+  },
+  "author": "QCRadar <support@qcradar.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
