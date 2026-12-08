@@ -64,6 +64,7 @@ docker run --rm -i qcradar-mcp-server
 ## Live Tools & Open Data
 
 - **QC Photo Finder**: [https://qcradar.com/qc](https://qcradar.com/qc)
+- **Shopping Agent Link Converter**: [https://qcradar.com/link-converter](https://qcradar.com/link-converter) (browser UI matching parse_china_shopping_link, clean raw links & 100-line CSV export)
 - **Agent Fulfillment Index**: [https://qcradar.com/agent-fulfillment](https://qcradar.com/agent-fulfillment)
 - **International Shipping Cost Estimator**: [https://qcradar.com/shipping-cost](https://qcradar.com/shipping-cost)
 - **Total Landed Cost Comparison**: [https://qcradar.com/cheapest-shopping-agent](https://qcradar.com/cheapest-shopping-agent)
