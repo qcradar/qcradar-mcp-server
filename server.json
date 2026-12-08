@@ -1,9 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.qcradar/qcradar-mcp-server",
   "title": "QCRadar Shopping Agent Benchmarks & Link Parser",
-  "description": "Read-only MCP server for cross-border shopping-agent comparisons, 11-country freight quotes, 20-day QC fulfillment turnaround benchmarks, and local Taobao/Weidian/1688 URL parsing.",
-  "version": "1.0.0",
+  "description": "Read-only MCP for shopping-agent comparisons, freight quotes, QC benchmarks, and China URL parsing.",
+  "version": "1.0.1",
   "websiteUrl": "https://qcradar.com/",
   "repository": {
     "url": "https://github.com/qcradar/qcradar-mcp-server",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "@qcradar/mcp-server",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       }

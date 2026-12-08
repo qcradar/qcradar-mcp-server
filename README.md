@@ -1,5 +1,7 @@
 # QCRadar MCP Server
 
+[![QCRadar MCP Server on Glama](https://glama.ai/mcp/servers/qcradar/qcradar-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/qcradar/qcradar-mcp-server)
+
 Read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server providing AI assistants with live cross-border shopping-agent benchmarks, 11-country international parcel freight quotes, 20-day warehouse QC turnaround metrics, active shipping voucher summaries, and 100% local marketplace link normalization.
 
 > **Read-only & Privacy-safe**: Exposes only public cached aggregate endpoints on `api.qcradar.com` and zero-network URL parsing. Referral codes and tracking parameters are stripped; no user credentials, private accounts, or bulk QC media endpoints are accessed.
@@ -14,7 +16,19 @@ Read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) serve
 | `get_agent_fulfillment_index` | Rolling 20-day post-purchase QC turnaround rate and P50/P80 lead-time benchmarks with methodology caveats | Read-only (`GET /api/fulfillment`) |
 | `get_agent_coupons` | Verified new-user shipping voucher packs for currently active, purchasable shopping agents | Read-only (`GET /api/spreadsheet/coupons`) |
 
+## Try Online on Glama
+
+You can inspect this server before installing it on the [QCRadar MCP Server Glama listing](https://glama.ai/mcp/servers/qcradar/qcradar-mcp-server):
+- Browse the server's 5 read-only tools and check its Glama quality score
+- Test the server interactively online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Quick Start
+
+### Run via npx (Node.js >= 20)
+
+```sh
+npx -y @qcradar/mcp-server
+```
 
 ### Run from Source (Node.js >= 20)
 

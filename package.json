@@ -1,11 +1,12 @@
 {
   "name": "@qcradar/mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mcpName": "io.github.qcradar/qcradar-mcp-server",
   "description": "Read-only Model Context Protocol (MCP) server for cross-border shopping agent comparisons, 11-country international shipping quotes, 20-day fulfillment turnaround benchmarks, and local marketplace link parsing.",
   "type": "module",
   "main": "./src/server.mjs",
   "bin": {
-    "qcradar-mcp-server": "./src/cli.mjs"
+    "qcradar-mcp-server": "src/cli.mjs"
   },
   "exports": {
     ".": "./src/server.mjs"
@@ -36,7 +37,7 @@
   "homepage": "https://qcradar.com/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/qcradar/qcradar-mcp-server.git"
+    "url": "git+https://github.com/qcradar/qcradar-mcp-server.git"
   },
   "bugs": {
     "url": "https://github.com/qcradar/qcradar-mcp-server/issues"
