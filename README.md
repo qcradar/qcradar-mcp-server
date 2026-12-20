@@ -68,6 +68,8 @@ docker run --rm -i qcradar-mcp-server
 - **Agent Fulfillment Index**: [https://qcradar.com/agent-fulfillment](https://qcradar.com/agent-fulfillment)
 - **International Shipping Cost Estimator**: [https://qcradar.com/shipping-cost](https://qcradar.com/shipping-cost)
 - **Total Landed Cost Comparison**: [https://qcradar.com/cheapest-shopping-agent](https://qcradar.com/cheapest-shopping-agent)
+- **Verified Agent Spreadsheets**: [https://qcradar.com/spreadsheet](https://qcradar.com/spreadsheet) ([KakoBuy](https://qcradar.com/kakobuy-spreadsheet) · [OopBuy](https://qcradar.com/oopbuy-spreadsheet) · [LitBuy](https://qcradar.com/litbuy-spreadsheet) · [USFans](https://qcradar.com/usfans-spreadsheet) · [Sugargoo](https://qcradar.com/sugargoo-spreadsheet) · [Boonbuy](https://qcradar.com/boonbuy-spreadsheet))
+- **Haul Planner & Volumetric Weight Calculator**: [https://qcradar.com/haul-planner](https://qcradar.com/haul-planner)
 - **Shopping Agent Coupons**: [https://qcradar.com/coupons](https://qcradar.com/coupons)
 - **Open Methodology & Benchmarks**: [https://qcradar.github.io/](https://qcradar.github.io/) · [Zenodo Dataset (DOI: 10.5281/zenodo.24944148)](https://zenodo.org/records/24944148)
 
