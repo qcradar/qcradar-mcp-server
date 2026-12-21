@@ -72,6 +72,7 @@ docker run --rm -i qcradar-mcp-server
 - **Haul Planner & Volumetric Weight Calculator**: [https://qcradar.com/haul-planner](https://qcradar.com/haul-planner)
 - **Shopping Agent Coupons**: [https://qcradar.com/coupons](https://qcradar.com/coupons)
 - **Open Methodology & Benchmarks**: [https://qcradar.github.io/](https://qcradar.github.io/) · [Zenodo Dataset (DOI: 10.5281/zenodo.24944148)](https://zenodo.org/records/24944148)
+- **Official Browser Extensions**: [Chrome Web Store](https://chromewebstore.google.com/detail/qcradar-qc-finder-%E2%80%94-qc-ph/enoklfaobjnbgmjpkofcpfkdkcfpenne) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/qcradar-qc-finder-%E2%80%94-qc-ph/nimijaiopcjkgdaandemhachfngonapa) · [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/qcradar-qc-finder/)
 
 ## Data Caveats
 
